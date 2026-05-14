@@ -2,7 +2,7 @@
 
 An interactive Augmented Reality (AR) experience where you can summon a trio of dancing Scuba Cats simply by **striking a DAB**!
 
-![Scuba Cat](scuba_cat.gif)
+![Scuba Cat](scuba_cat.gif) ![Scuba Cat](scuba_cat.gif) ![Scuba Cat](scuba_cat.gif) ![Scuba Cat](scuba_cat.gif)
 
 ## ✨ Features
 
